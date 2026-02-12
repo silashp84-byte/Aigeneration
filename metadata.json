@@ -1,0 +1,5 @@
+{
+  "name": "AI Persona Shifter",
+  "description": "An AI assistant that can dynamically 'modify' its persona and response style based on user instructions.",
+  "requestFramePermissions": []
+}
